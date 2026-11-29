@@ -431,6 +431,8 @@ footer {
   border: 1px solid #444444;
   padding: 7px;
 
+  background: transparent;
+
   transition: transform 0.4s ease;
 }
 
